@@ -1,6 +1,8 @@
 # mosquitofish_CTmax-min
 scripts for reproduction of results in mosquitofish CTmax/min project
 
+rmats_max.sh is for detecting alternative splicing events and calculating PSI 
+
 # The following scripts should be run in R
 run gene_pca.R for plotting PCA on gene expression;
 run DEG+topGO.R for differentially expressed genes (DEGs) analysis
